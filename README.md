@@ -23,9 +23,6 @@ A Fabric mod that turns the Allay into an inventory guardian on death, offering 
 ### Lifesteal (`lifesteal`)
 A lightweight Fabric 1.21.1 mod for high-stakes PvP where players steal hearts on kills and are automatically banned when their health reaches zero hearts.
 
-### Random Block Placement (`randombp`)
-A Fabric mod that randomizes block selection from your hotbar when placing blocks, with a toggleable keybind (default `R`), a HUD indicator, and support for both vanilla and modded blocks.
-
 ### Mac Resolution Fix (`macresolutionfix`)
 A client-side Fabric mod that fixes macOS Retina/resolution scaling issues in Minecraft.
 
