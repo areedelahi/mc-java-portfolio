@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I",
+    "S",
+    "S"
+  ],
+  "key": {
+    "I": "echoes_of_the_void:alpha_iron_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "echoes_of_the_void:alpha_iron_shovel",
+    "count": 1
+  }
+}

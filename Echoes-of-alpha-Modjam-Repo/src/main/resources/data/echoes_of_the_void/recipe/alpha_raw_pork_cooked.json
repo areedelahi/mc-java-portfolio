@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "echoes_of_the_void:alpha_raw_pork",
+  "result": {
+    "id": "echoes_of_the_void:alpha_cooked_pork",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

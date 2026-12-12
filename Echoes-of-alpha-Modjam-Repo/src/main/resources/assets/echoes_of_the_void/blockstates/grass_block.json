@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=false": {
+      "model": "echoes_of_the_void:block/alpha_grass_block"
+    },
+    "snowy=true": {
+      "model": "echoes_of_the_void:block/alpha_grass_block"
+    }
+  }
+}

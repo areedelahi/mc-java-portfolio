@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "P": "echoes_of_the_void:oak_planks",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "echoes_of_the_void:alpha_wooden_pickaxe",
+    "count": 1
+  }
+}

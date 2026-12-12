@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:apple", "minecraft:arrow", "minecraft:bow", "minecraft:coal", "minecraft:diamond", "minecraft:iron_ingot", "minecraft:gold_ingot", "minecraft:stick", "minecraft:bowl", "minecraft:mushroom_stew", "minecraft:string", "minecraft:feather", "minecraft:gunpowder", "minecraft:wheat_seeds", "minecraft:wheat", "minecraft:bread", "minecraft:flint", "minecraft:porkchop", "minecraft:cooked_porkchop", "minecraft:painting", "minecraft:oak_door", "minecraft:oak_sign", "minecraft:bucket", "minecraft:water_bucket", "minecraft:lava_bucket", "minecraft:minecart", "minecraft:saddle", "minecraft:redstone", "minecraft:snowball", "minecraft:oak_boat", "minecraft:leather", "minecraft:milk_bucket", "minecraft:brick", "minecraft:clay_ball", "minecraft:sugar_cane", "minecraft:paper", "minecraft:book", "minecraft:slime_ball", "minecraft:egg", "minecraft:compass", "minecraft:fishing_rod", "minecraft:clock", "minecraft:glowstone_dust", "minecraft:bone", "minecraft:sugar",
+    "minecraft:wooden_sword", "minecraft:wooden_shovel", "minecraft:wooden_pickaxe", "minecraft:wooden_axe", "minecraft:wooden_hoe",
+    "minecraft:stone_sword", "minecraft:stone_shovel", "minecraft:stone_pickaxe", "minecraft:stone_axe", "minecraft:stone_hoe",
+    "minecraft:iron_sword", "minecraft:iron_shovel", "minecraft:iron_pickaxe", "minecraft:iron_axe", "minecraft:iron_hoe",
+    "minecraft:golden_sword", "minecraft:golden_shovel", "minecraft:golden_pickaxe", "minecraft:golden_axe", "minecraft:golden_hoe",
+    "minecraft:diamond_sword", "minecraft:diamond_shovel", "minecraft:diamond_pickaxe", "minecraft:diamond_axe", "minecraft:diamond_hoe",
+    "minecraft:leather_helmet", "minecraft:leather_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots",
+    "minecraft:chainmail_helmet", "minecraft:chainmail_chestplate", "minecraft:chainmail_leggings", "minecraft:chainmail_boots",
+    "minecraft:iron_helmet", "minecraft:iron_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots",
+    "minecraft:golden_helmet", "minecraft:golden_chestplate", "minecraft:golden_leggings", "minecraft:golden_boots",
+    "minecraft:diamond_helmet", "minecraft:diamond_chestplate", "minecraft:diamond_leggings", "minecraft:diamond_boots",
+    "minecraft:chest_minecart", "minecraft:furnace_minecart",
+
+    "minecraft:oak_sapling", "minecraft:sponge", "minecraft:white_wool", "minecraft:white_bed", "minecraft:dandelion", "minecraft:poppy", "minecraft:brown_mushroom", "minecraft:red_mushroom", "minecraft:tnt", "minecraft:torch", "minecraft:oak_stairs", "minecraft:chest", "minecraft:ladder", "minecraft:cobblestone_stairs", "minecraft:lever", "minecraft:stone_pressure_plate", "minecraft:iron_door", "minecraft:oak_pressure_plate", "minecraft:redstone_torch", "minecraft:stone_button", "minecraft:jukebox", "minecraft:oak_fence", "minecraft:oak_fence_gate",
+
+    "echoes_of_the_void:grass_block", "echoes_of_the_void:dirt", "echoes_of_the_void:stone", "echoes_of_the_void:cobblestone", "echoes_of_the_void:sand", "echoes_of_the_void:gravel", "echoes_of_the_void:oak_log", "echoes_of_the_void:oak_leaves",
+    "echoes_of_the_void:coal_ore", "echoes_of_the_void:iron_ore", "echoes_of_the_void:gold_ore", "echoes_of_the_void:diamond_ore", "echoes_of_the_void:redstone_ore", "echoes_of_the_void:lapis_ore",
+    "echoes_of_the_void:oak_planks", "echoes_of_the_void:bricks", "echoes_of_the_void:glass", "echoes_of_the_void:bookshelf", "echoes_of_the_void:mossy_cobblestone", "echoes_of_the_void:obsidian",
+    "echoes_of_the_void:iron_block", "echoes_of_the_void:gold_block", "echoes_of_the_void:diamond_block",
+    "echoes_of_the_void:crafting_table", "echoes_of_the_void:furnace",
+    "echoes_of_the_void:bedrock", "echoes_of_the_void:cactus", "echoes_of_the_void:sugar_cane", "echoes_of_the_void:snow", "echoes_of_the_void:ice", "echoes_of_the_void:clay", "echoes_of_the_void:torch",
+    "echoes_of_the_void:alpha_water_bucket",
+    "echoes_of_the_void:alpha_wooden_pickaxe", "echoes_of_the_void:alpha_wooden_axe", "echoes_of_the_void:alpha_wooden_shovel", "echoes_of_the_void:alpha_wooden_sword",
+    "echoes_of_the_void:alpha_stone_pickaxe", "echoes_of_the_void:alpha_stone_axe", "echoes_of_the_void:alpha_stone_shovel", "echoes_of_the_void:alpha_stone_sword",
+    "echoes_of_the_void:alpha_iron_pickaxe", "echoes_of_the_void:alpha_iron_axe", "echoes_of_the_void:alpha_iron_shovel", "echoes_of_the_void:alpha_iron_sword",
+    "echoes_of_the_void:alpha_gold_pickaxe", "echoes_of_the_void:alpha_gold_axe", "echoes_of_the_void:alpha_gold_shovel", "echoes_of_the_void:alpha_gold_sword",
+    "echoes_of_the_void:alpha_diamond_pickaxe", "echoes_of_the_void:alpha_diamond_axe", "echoes_of_the_void:alpha_diamond_shovel", "echoes_of_the_void:alpha_diamond_sword"
+  ]
+}

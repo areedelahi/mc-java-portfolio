@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "auctionhouse",
+    "name": "Auction House & Gem Economy",
+    "description": "A dual-currency economy mod with an auction house (coins) and gem shop (gems earned by playtime). Designed for RLCraft Dregora.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["DregoraTeam"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

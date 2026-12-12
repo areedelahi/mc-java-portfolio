@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": "echoes_of_the_void:oak_planks"
+  },
+  "result": {
+    "id": "echoes_of_the_void:crafting_table",
+    "count": 1
+  }
+}

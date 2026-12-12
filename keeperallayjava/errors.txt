@@ -1,0 +1,70 @@
+
+> Configure project :
+Fabric Loom: 1.16.2
+
+> Task :compileJava FAILED
+/Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:160: error: random has protected access in Level
+                        if (world.random.nextInt(120) == 0) {
+                                 ^
+/Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:161: error: random has protected access in Level
+                            float pitch = (world.random.nextFloat() - world.random.nextFloat()) * 0.2F + 1.0F;
+                                                ^
+/Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:161: error: random has protected access in Level
+                            float pitch = (world.random.nextFloat() - world.random.nextFloat()) * 0.2F + 1.0F;
+                                                                           ^
+/Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:165: error: random has protected access in Level
+                        if (!allay.getMoveControl().hasWanted() || world.random.nextInt(80) == 0) {
+                                                                        ^
+/Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:167: error: random has protected access in Level
+                            double angle = world.random.nextDouble() * 2.0 * Math.PI;
+                                                ^
+/Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:168: error: random has protected access in Level
+                            double distance = world.random.nextDouble() * 10.0; 
+                                                   ^
+/Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:172: error: random has protected access in Level
+                            double targetY = data.originPos.getY() + 3.0 + (world.random.nextDouble() * 2.0);
+                                                                                 ^
+7 errors
+
+[Incubating] Problems report is available at: file:///Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:160: error: random has protected access in Level
+                          if (world.random.nextInt(120) == 0) {
+                                   ^
+  /Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:161: error: random has protected access in Level
+                              float pitch = (world.random.nextFloat() - world.random.nextFloat()) * 0.2F + 1.0F;
+                                                  ^
+  /Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:161: error: random has protected access in Level
+                              float pitch = (world.random.nextFloat() - world.random.nextFloat()) * 0.2F + 1.0F;
+                                                                             ^
+  /Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:165: error: random has protected access in Level
+                          if (!allay.getMoveControl().hasWanted() || world.random.nextInt(80) == 0) {
+                                                                          ^
+  /Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:167: error: random has protected access in Level
+                              double angle = world.random.nextDouble() * 2.0 * Math.PI;
+                                                  ^
+  /Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:168: error: random has protected access in Level
+                              double distance = world.random.nextDouble() * 10.0; 
+                                                     ^
+  /Users/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperAllayMod.java:172: error: random has protected access in Level
+                              double targetY = data.originPos.getY() + 3.0 + (world.random.nextDouble() * 2.0);
+                                                                                   ^
+  7 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 798ms
+1 actionable task: 1 executed

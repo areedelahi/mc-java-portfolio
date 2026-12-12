@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": { "model": "echoes_of_the_void:block/alpha_portal_ns" },
+    "axis=z": { "model": "echoes_of_the_void:block/alpha_portal_ew" }
+  }
+}

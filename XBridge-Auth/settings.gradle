@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = uri("https://maven.fabricmc.net/") }
+    }
+
+    plugins {
+        id 'net.fabricmc.fabric-loom' version "${fabric_loom_version}"
+        id 'com.gradleup.shadow' version "${shadow_version}"
+    }
+}
+
+rootProject.name = 'xbridge'
+
+include 'common'
+include 'fabric'

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "SC",
+    " S"
+  ],
+  "key": {
+    "C": "echoes_of_the_void:cobblestone",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "echoes_of_the_void:alpha_stone_axe",
+    "count": 1
+  }
+}

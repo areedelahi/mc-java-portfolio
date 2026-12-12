@@ -1,0 +1,48 @@
+plugins {
+    id 'net.fabricmc.fabric-loom'
+}
+
+base {
+    archivesName = 'xbridge-fabric-universal'
+}
+
+repositories {
+    maven { url = uri("https://maven.fabricmc.net/") }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${rootProject.property('minecraft_version')}"
+
+    implementation "net.fabricmc:fabric-loader:${rootProject.property('fabric_loader_version')}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${rootProject.property('fabric_api_version')}"
+
+    include implementation(project(':common'))
+
+    include implementation("com.github.retrooper:packetevents-fabric:${rootProject.property('packetevents_version')}")
+    implementation("com.github.retrooper:packetevents-api:${rootProject.property('packetevents_version')}")
+
+    include implementation("com.microsoft.azure:msal4j:${rootProject.property('msal4j_version')}")
+    include implementation("com.google.code.gson:gson:2.11.0")
+}
+
+loom {
+    mods {
+        xbridge {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+jar {
+    from("LICENSE") {
+        rename { "${it}_${project.base.archivesName.get()}" }
+    }
+}

@@ -1,0 +1,19 @@
+# BonemealPlusPlus Configuration
+# ================================
+# Add any block material name to enable bonemeal growth on it.
+# Uses Bukkit Material names (e.g., SUGAR_CANE, CACTUS, etc.)
+# See: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+
+# List of blocks that bonemeal can be used on
+bonemealable-blocks:
+  - SUGAR_CANE
+
+# Maximum height sugarcane/cactus/bamboo can grow to via bonemeal
+# (vanilla max is 3 for sugarcane/cactus, 16 for bamboo)
+max-growth-height: 3
+
+# Whether to consume the bonemeal item when used
+consume-bonemeal: true
+
+# Whether to show green particles when bonemeal is used
+show-particles: true

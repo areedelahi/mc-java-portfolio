@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "echoes_of_the_void:alpha_clay_ball",
+  "result": {
+    "id": "echoes_of_the_void:alpha_brick",
+    "count": 1
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

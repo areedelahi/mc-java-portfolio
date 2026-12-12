@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "unstable=false": {
+      "model": "echoes_of_the_void:block/alpha_tnt"
+    },
+    "unstable=true": {
+      "model": "echoes_of_the_void:block/alpha_tnt"
+    }
+  }
+}

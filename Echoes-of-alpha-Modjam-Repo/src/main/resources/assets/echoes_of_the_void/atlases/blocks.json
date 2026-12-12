@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "echoes_of_the_void:block/alpha_water_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "echoes_of_the_void:block/alpha_water_flow"
+    }
+  ]
+}

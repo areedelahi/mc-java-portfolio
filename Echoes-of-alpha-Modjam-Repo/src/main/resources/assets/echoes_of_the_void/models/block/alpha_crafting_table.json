@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/cube",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "echoes_of_the_void:block/crafting_table_front",
+    "down": "echoes_of_the_void:block/alpha_oak_planks",
+    "up": "echoes_of_the_void:block/crafting_table_top",
+    "north": "echoes_of_the_void:block/crafting_table_front",
+    "east": "echoes_of_the_void:block/crafting_table_side",
+    "south": "echoes_of_the_void:block/crafting_table_side",
+    "west": "echoes_of_the_void:block/crafting_table_front"
+  }
+}

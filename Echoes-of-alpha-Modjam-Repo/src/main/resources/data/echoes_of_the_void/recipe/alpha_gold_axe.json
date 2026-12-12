@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GG",
+    "SG",
+    " S"
+  ],
+  "key": {
+    "G": "echoes_of_the_void:alpha_gold_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "echoes_of_the_void:alpha_gold_axe",
+    "count": 1
+  }
+}

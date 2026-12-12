@@ -1,0 +1,41 @@
+# Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# OS specific
+.DS_Store
+thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Minecraft/Forge
+run/
+rlcraft-server/
+*.zip
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+.gradle/
+target/
+dist/
+.idea/
+.vscode/
+*.class
+*.mcpack
+*.mcaddon

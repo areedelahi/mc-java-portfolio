@@ -1,0 +1,62 @@
+# ============================================
+# ClaimsPlugin Configuration
+# ============================================
+
+# --- TNT Settings ---
+tnt:
+  # Completely disable TNT crafting
+  disable-crafting: true
+  # Prevent TNT explosions from damaging the world
+  disable-block-damage: true
+  # Prevent TNT from hurting entities/players
+  disable-entity-damage: true
+  # Prevent TNT minecarts from exploding
+  disable-minecart-tnt: true
+  # Prevent end crystals from exploding
+  disable-end-crystals: true
+  # Prevent respawn anchors from exploding (outside the Nether)
+  disable-respawn-anchor-explosions: true
+  # Prevent beds from exploding (outside the Overworld)
+  disable-bed-explosions: false
+
+# --- Claim Settings ---
+claims:
+  # Maximum volume of a single claim in blocks (default 125000 = 50x50x50)
+  max-claim-volume: 125000
+  # Maximum number of claims a player can have
+  max-claims-per-player: 1
+  # Allow claiming in the Nether
+  allow-nether: false
+  # Allow claiming in the End
+  allow-end: false
+  # Worlds where claiming is disabled entirely (by world name)
+  disabled-worlds: []
+
+# --- Permission Defaults (for new claims) ---
+permission-defaults:
+  # Allow all players to enter by default
+  allow-entry: true
+  # Deny block breaking/placing by default
+  allow-build: false
+  # Deny item/XP pickup by default
+  allow-pickup: false
+
+# --- Messages ---
+messages:
+  prefix: "&8[&6Claims&8] &r"
+  chunk-claimed: "&aYou have successfully created a claim!"
+  chunk-unclaimed: "&eYou have unclaimed your land."
+  already-claimed-by-you: "&eYou already own this claim."
+  already-claimed-by-other: "&cThis land is already claimed by &f%owner%&c."
+  max-claims-reached: "&cYou have reached the maximum number of claims (%max%)."
+  no-claim-here: "&cYou do not own a claim here."
+  no-claim-owned: "&cYou do not have any claims."
+  not-allowed-entry: "&cYou are not allowed to enter this claimed zone."
+  not-allowed-build: "&cYou are not allowed to build in this claimed zone."
+  not-allowed-pickup: "&cYou are not allowed to pick up items here."
+  tnt-disabled: "&cTNT is completely disabled on this server."
+  claim-world-disabled: "&cClaiming is not allowed in this world."
+  config-reloaded: "&aConfiguration reloaded successfully."
+  player-not-found: "&cPlayer not found: &f%player%"
+  claim-removed-admin: "&aRemoved claim for player &f%player%&a."
+  no-permission: "&cYou do not have permission to do that."

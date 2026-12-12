@@ -1,0 +1,28 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Peacekeeper Add-On",
+    "description": "Complete Professional PVP and Combat Manager",
+    "uuid": "ee314411-dfdb-48ed-9cc7-1166a7a6b10d",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 10]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "42ab8eff-3c90-40bd-9d0c-edcd58a3479a",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.6.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon"
+  }
+}

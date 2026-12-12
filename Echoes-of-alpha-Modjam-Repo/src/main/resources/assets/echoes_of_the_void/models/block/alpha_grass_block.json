@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "ambientocclusion": false,
+  "textures": {
+    "top": "echoes_of_the_void:block/alpha_grass_block_top",
+    "bottom": "echoes_of_the_void:block/alpha_dirt",
+    "side": "echoes_of_the_void:block/alpha_grass_block_side",
+    "particle": "echoes_of_the_void:block/alpha_dirt"
+  }
+}

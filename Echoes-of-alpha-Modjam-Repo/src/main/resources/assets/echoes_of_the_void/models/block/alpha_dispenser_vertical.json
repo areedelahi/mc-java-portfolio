@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_vertical",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "echoes_of_the_void:block/dispenser_front",
+    "front": "echoes_of_the_void:block/dispenser_front",
+    "side": "echoes_of_the_void:block/furnace_side"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "P"
+  ],
+  "key": {
+    "P": "echoes_of_the_void:oak_planks"
+  },
+  "result": {
+    "id": "minecraft:stick",
+    "count": 4
+  }
+}

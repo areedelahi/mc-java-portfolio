@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "ambientocclusion": false,
+  "textures": {
+    "top": "echoes_of_the_void:block/alpha_tnt_top",
+    "bottom": "echoes_of_the_void:block/alpha_tnt_bottom",
+    "side": "echoes_of_the_void:block/alpha_tnt_side"
+  }
+}

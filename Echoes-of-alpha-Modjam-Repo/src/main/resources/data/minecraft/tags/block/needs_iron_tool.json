@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "echoes_of_the_void:gold_ore",
+    "echoes_of_the_void:diamond_ore",
+    "echoes_of_the_void:redstone_ore",
+    "echoes_of_the_void:gold_block",
+    "echoes_of_the_void:diamond_block"
+  ]
+}

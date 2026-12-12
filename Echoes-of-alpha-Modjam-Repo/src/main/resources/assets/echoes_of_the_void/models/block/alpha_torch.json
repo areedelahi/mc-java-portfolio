@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/torch",
+  "ambientocclusion": false,
+  "textures": {
+    "torch": "echoes_of_the_void:block/alpha_torch"
+  }
+}

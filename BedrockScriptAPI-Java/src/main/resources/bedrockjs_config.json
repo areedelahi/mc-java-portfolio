@@ -1,0 +1,6 @@
+{
+  "supportedApiVersion": "2.8.0",
+  "modules": [
+    "@minecraft/server"
+  ]
+}

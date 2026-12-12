@@ -1,0 +1,16 @@
+build/
+bin/
+.gradle/
+*.jar
+*.class
+.DS_Store
+
+
+out/
+target/
+dist/
+.idea/
+.vscode/
+*.zip
+*.mcpack
+*.mcaddon

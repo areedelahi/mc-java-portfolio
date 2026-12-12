@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "echoes_of_the_void:dirt",
+    "echoes_of_the_void:grass_block",
+    "echoes_of_the_void:sand",
+    "echoes_of_the_void:gravel",
+    "echoes_of_the_void:clay",
+    "echoes_of_the_void:snow"
+  ]
+}

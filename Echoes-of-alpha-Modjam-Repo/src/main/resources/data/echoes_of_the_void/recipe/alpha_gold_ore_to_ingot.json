@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "echoes_of_the_void:gold_ore",
+  "result": {
+    "id": "echoes_of_the_void:alpha_gold_ingot",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

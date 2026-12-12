@@ -1,0 +1,10 @@
+{
+  "type": "echoes_of_the_void:alpha_era",
+  "generator": {
+    "type": "echoes_of_the_void:alpha_generator",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "echoes_of_the_void:alpha_remnant"
+    }
+  }
+}

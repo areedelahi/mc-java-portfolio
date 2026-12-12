@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "lifesteal",
+	"version": "${version}",
+	"name": "Lifesteal Mod",
+	"description": "A simple lifesteal mod with max hearts, revive beacons, and bans on 0 hearts.",
+	"authors": [
+		"Areed Elahi"
+	],
+	"contact": {
+	},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.lifesteal.LifestealMod"
+		]
+	},
+	"mixins": [
+	],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

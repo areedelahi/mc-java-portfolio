@@ -1,0 +1,36 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.claims'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' }
+    maven { url = 'https://oss.sonatype.org/content/repositories/snapshots/' }
+    maven { url = 'https://repo.opencollab.dev/main/' }
+}
+
+dependencies {
+    compileOnly 'org.spigotmc:spigot-api:1.21.4-R0.1-SNAPSHOT'
+    compileOnly 'org.geysermc.floodgate:api:2.2.3-SNAPSHOT'
+}
+
+processResources {
+    filesMatching('plugin.yml') {
+        expand(
+            'version': project.version
+        )
+    }
+}
+
+jar {
+    archiveBaseName.set('ClaimsPlugin')
+    archiveVersion.set(project.version.toString())
+}

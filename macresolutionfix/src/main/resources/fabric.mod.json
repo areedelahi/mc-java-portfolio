@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "macresolutionfix",
+  "version": "1.0.0",
+  "name": "Mac Resolution Fix",
+  "description": "Fixes macOS bug where fullscreen resets to native resolution instead of game options.",
+  "authors": ["areedelahi"],
+  "contact": {},
+  "license": "ARR",
+  "environment": "client",
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "macresolutionfix.mixins.json"
+  ]
+}

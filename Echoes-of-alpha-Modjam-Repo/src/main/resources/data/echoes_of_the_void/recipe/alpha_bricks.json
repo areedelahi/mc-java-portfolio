@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": "echoes_of_the_void:alpha_brick"
+  },
+  "result": {
+    "id": "echoes_of_the_void:bricks",
+    "count": 1
+  }
+}

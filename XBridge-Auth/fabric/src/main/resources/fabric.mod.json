@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "xbridge",
+  "version": "${version}",
+  "name": "XBridge",
+  "description": "Cross-platform Xbox Live authentication bridge for Minecraft Java Edition. Authenticate with your Xbox account and sync your identity across Java and Bedrock servers.",
+  "authors": [
+    "areed"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/xbridge/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.areed.xbridge.fabric.XBridgeFabricMod"
+    ],
+    "client": [
+      "com.areed.xbridge.fabric.XBridgeFabricClient"
+    ],
+    "server": [
+      "com.areed.xbridge.fabric.XBridgeFabricServer"
+    ]
+  },
+  "mixins": [
+    "xbridge.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.1.0",
+    "java": ">=25"
+  },
+  "suggests": {
+    "fabric-api": "*"
+  }
+}

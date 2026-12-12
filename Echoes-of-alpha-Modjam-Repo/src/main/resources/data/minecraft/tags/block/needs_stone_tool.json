@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "echoes_of_the_void:iron_ore",
+    "echoes_of_the_void:lapis_ore",
+    "echoes_of_the_void:iron_block"
+  ]
+}

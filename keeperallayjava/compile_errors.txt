@@ -1,0 +1,160 @@
+
+> Configure project :
+Fabric Loom: 1.14.10
+
+> Task :compileJava FAILED
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:38: error: method getList in class CompoundTag cannot be applied to given types;
+        ListTag list = tag.getList("Keepers", 10);
+                          ^
+  required: String
+  found:    String,int
+  reason: actual and formal argument lists differ in length
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:40: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+            CompoundTag keeperTag = list.getCompound(i);
+                                                    ^
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:41: error: cannot find symbol
+            UUID uuid = keeperTag.getUUID("UUID");
+                                 ^
+  symbol:   method getUUID(String)
+  location: variable keeperTag of type CompoundTag
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:45: error: incompatible types: Optional<Integer> cannot be converted to int
+                data.originPos = new BlockPos(keeperTag.getInt("OriginX"), keeperTag.getInt("OriginY"), keeperTag.getInt("OriginZ"));
+                                                              ^
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:48: error: incompatible types: Optional<Boolean> cannot be converted to boolean
+            data.isDeparting = keeperTag.getBoolean("IsDeparting");
+                                                   ^
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:49: error: incompatible types: Optional<Integer> cannot be converted to int
+            data.departTicks = keeperTag.getInt("DepartTicks");
+                                               ^
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:51: error: method getList in class CompoundTag cannot be applied to given types;
+            ListTag itemsTag = keeperTag.getList("Items", 10);
+                                        ^
+  required: String
+  found:    String,int
+  reason: actual and formal argument lists differ in length
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:53: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+                CompoundTag itemTag = itemsTag.getCompound(j);
+                                                          ^
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:54: error: bad operand types for binary operator '&'
+                int slot = itemTag.getByte("Slot") & 255;
+                                                   ^
+  first type:  Optional<Byte>
+  second type: int
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:56: error: cannot find symbol
+                    data.items.set(slot, ItemStack.parseOptional(lookupProvider, itemTag));
+                                                  ^
+  symbol:   method parseOptional(Provider,CompoundTag)
+  location: class ItemStack
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:65: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:70: error: cannot find symbol
+            keeperTag.putUUID("UUID", entry.getKey());
+                     ^
+  symbol:   method putUUID(String,UUID)
+  location: variable keeperTag of type CompoundTag
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:87: error: cannot find symbol
+                    itemsTag.add(stack.save(lookupProvider, itemTag));
+                                      ^
+  symbol:   method save(Provider,CompoundTag)
+  location: variable stack of type ItemStack
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:99: error: cannot find symbol
+        SavedData.Factory<KeeperDataManager> factory = new SavedData.Factory<>(
+                 ^
+  symbol:   class Factory
+  location: class SavedData
+/var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:99: error: cannot find symbol
+        SavedData.Factory<KeeperDataManager> factory = new SavedData.Factory<>(
+                                                                    ^
+  symbol:   class Factory
+  location: class SavedData
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+15 errors
+
+[Incubating] Problems report is available at: file:///var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:38: error: method getList in class CompoundTag cannot be applied to given types;
+          ListTag list = tag.getList("Keepers", 10);
+                            ^
+    required: String
+    found:    String,int
+    reason: actual and formal argument lists differ in length
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:51: error: method getList in class CompoundTag cannot be applied to given types;
+              ListTag itemsTag = keeperTag.getList("Items", 10);
+                                          ^
+    required: String
+    found:    String,int
+    reason: actual and formal argument lists differ in length
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:40: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+              CompoundTag keeperTag = list.getCompound(i);
+                                                      ^
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:45: error: incompatible types: Optional<Integer> cannot be converted to int
+                  data.originPos = new BlockPos(keeperTag.getInt("OriginX"), keeperTag.getInt("OriginY"), keeperTag.getInt("OriginZ"));
+                                                                ^
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:48: error: incompatible types: Optional<Boolean> cannot be converted to boolean
+              data.isDeparting = keeperTag.getBoolean("IsDeparting");
+                                                     ^
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:49: error: incompatible types: Optional<Integer> cannot be converted to int
+              data.departTicks = keeperTag.getInt("DepartTicks");
+                                                 ^
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:53: error: incompatible types: Optional<CompoundTag> cannot be converted to CompoundTag
+                  CompoundTag itemTag = itemsTag.getCompound(j);
+                                                            ^
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:99: error: cannot find symbol
+          SavedData.Factory<KeeperDataManager> factory = new SavedData.Factory<>(
+                   ^
+    symbol:   class Factory
+    location: class SavedData
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:99: error: cannot find symbol
+          SavedData.Factory<KeeperDataManager> factory = new SavedData.Factory<>(
+                                                                      ^
+    symbol:   class Factory
+    location: class SavedData
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:65: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:54: error: bad operand types for binary operator '&'
+                  int slot = itemTag.getByte("Slot") & 255;
+                                                     ^
+    first type:  Optional<Byte>
+    second type: int
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:41: error: cannot find symbol
+              UUID uuid = keeperTag.getUUID("UUID");
+                                   ^
+    symbol:   method getUUID(String)
+    location: variable keeperTag of type CompoundTag
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:56: error: cannot find symbol
+                      data.items.set(slot, ItemStack.parseOptional(lookupProvider, itemTag));
+                                                    ^
+    symbol:   method parseOptional(Provider,CompoundTag)
+    location: class ItemStack
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:70: error: cannot find symbol
+              keeperTag.putUUID("UUID", entry.getKey());
+                       ^
+    symbol:   method putUUID(String,UUID)
+    location: variable keeperTag of type CompoundTag
+  /var/home/areedelahi/Documents/MCdevelopment/MinecraftMods/keeperallayjava/src/main/java/com/civ/keeperallay/KeeperDataManager.java:87: error: cannot find symbol
+                      itemsTag.add(stack.save(lookupProvider, itemTag));
+                                        ^
+    symbol:   method save(Provider,CompoundTag)
+    location: variable stack of type ItemStack
+  15 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2s
+1 actionable task: 1 executed

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "echoes_of_the_void:sand",
+  "result": {
+    "id": "echoes_of_the_void:glass",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

@@ -1,0 +1,64 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# node.js
+node_modules/
+
+# macos
+*.DS_Store
+__MACOSX/
+
+# temporary outputs and test addons
+addons/
+temp/
+temp_addon/
+test_addon/
+scratch/
+
+# generator scripts and tools
+tools/
+TestFile.java
+TestMethods.java
+TestRules.java
+
+
+# fabric
+run/
+
+# java
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+target/
+dist/
+*.jar
+*.class
+*.zip
+*.mcpack
+*.mcaddon
+

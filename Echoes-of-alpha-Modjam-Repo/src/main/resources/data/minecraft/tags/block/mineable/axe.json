@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "echoes_of_the_void:oak_log",
+    "echoes_of_the_void:oak_planks",
+    "echoes_of_the_void:crafting_table",
+    "echoes_of_the_void:bookshelf",
+    "echoes_of_the_void:ladder"
+  ]
+}

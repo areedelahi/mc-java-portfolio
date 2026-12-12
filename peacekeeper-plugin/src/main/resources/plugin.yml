@@ -1,0 +1,40 @@
+name: Peacekeeper
+version: '${version}'
+main: com.peacekeeper.PeacekeeperPlugin
+api-version: '1.21'
+description: Complete Professional PVP and Combat Manager
+authors: [Peacekeeper]
+
+commands:
+  pvp:
+    description: Request a PVP duel with another player
+    usage: /pvp [player]
+    permission: peacekeeper.pvp
+  pvp_accept:
+    description: Accept a pending PVP request
+    usage: /pvp_accept [hostName]
+    permission: peacekeeper.pvp
+  pvpzone_add:
+    description: Add a PVP zone (Admin Only)
+    usage: /pvpzone_add <name> <x1> <y1> <z1> <x2> <y2> <z2>
+    permission: peacekeeper.admin
+  pvpzone_remove:
+    description: Remove a PVP zone (Admin Only)
+    usage: /pvpzone_remove <name>
+    permission: peacekeeper.admin
+  pvpzone_list:
+    description: List all PVP zones
+    usage: /pvpzone_list
+    permission: peacekeeper.admin
+  pvptoggle:
+    description: Toggle the PVP manager plugin globally (Admin Only)
+    usage: /pvptoggle
+    permission: peacekeeper.admin
+
+permissions:
+  peacekeeper.pvp:
+    description: Allows using /pvp and /pvp_accept
+    default: true
+  peacekeeper.admin:
+    description: Allows managing PVP zones and toggling the plugin
+    default: op

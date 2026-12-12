@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "echoes_of_the_void:block/legacy_alpha_log"
+    },
+    "axis=z": {
+      "model": "echoes_of_the_void:block/legacy_alpha_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "echoes_of_the_void:block/legacy_alpha_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

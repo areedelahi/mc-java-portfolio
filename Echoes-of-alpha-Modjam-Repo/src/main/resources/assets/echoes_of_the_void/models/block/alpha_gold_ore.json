@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "ambientocclusion": false,
+  "textures": {
+    "all": "echoes_of_the_void:block/alpha_gold_ore"
+  }
+}

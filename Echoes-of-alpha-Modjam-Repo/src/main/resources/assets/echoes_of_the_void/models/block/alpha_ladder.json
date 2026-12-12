@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/ladder",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "echoes_of_the_void:block/alpha_ladder",
+    "texture": "echoes_of_the_void:block/alpha_ladder"
+  }
+}

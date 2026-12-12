@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "package": "com.echoesofthevoid.echoes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BlockEntityTypeMixin",
+    "CraftingMenuMixin",
+    "CraftingMenuRecipeMixin",
+    "SpreadingSnowyBlockMixin",
+    "EntityMixin",
+    "InstantEatMixin",
+    "EatHealMixin",
+    "CanEatMixin",
+    "FoodDataMixin",
+
+    "NoAttackCooldownMixin",
+    "RespawnMixin",
+    "ChatInterceptMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

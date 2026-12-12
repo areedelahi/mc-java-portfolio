@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "bedrockjs",
+	"version": "${version}",
+	"name": "BedrockJS",
+	"description": "Runs Bedrock Scripting API on Java Edition.",
+	"authors": [
+		"Areed Elahi"
+	],
+	"license": "All Rights Reserved",
+	"icon": "assets/bedrockjs/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.ExampleMod"
+		],
+		"client": [
+			"com.example.client.ExampleModClient"
+		]
+	},
+	"mixins": [
+		"modid.mixins.json",
+		{
+			"config": "modid.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": ">=26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "echoes_of_the_void",
+	"version": "${version}",
+	"name": "Echoes Of the Void",
+	"description": "Revisit the Old days of Alpha Minecraft as a new dimension, but with a twist.",
+	"authors": [
+		"Areed Elahi"
+	],
+	"contact": {
+	},
+	"license": "ARR",
+	"icon": "assets/echoes_of_the_void/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.echoesofthevoid.echoes.EchoesOfTheVoid"
+		],
+		"client": [
+			"com.echoesofthevoid.echoes.client.EchoesOfTheVoidClient"
+		]
+	},
+	"mixins": [
+		"echoes_of_the_void.mixins.json",
+		{
+			"config": "echoes_of_the_void.mixins.client.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

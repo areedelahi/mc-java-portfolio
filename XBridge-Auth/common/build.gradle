@@ -1,0 +1,12 @@
+plugins {
+    id 'java-library'
+}
+
+dependencies {
+
+    api "com.microsoft.azure:msal4j:${rootProject.property('msal4j_version')}"
+
+    api 'com.google.code.gson:gson:2.11.0'
+
+    compileOnly 'org.slf4j:slf4j-api:2.0.16'
+}

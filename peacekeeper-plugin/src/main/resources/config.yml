@@ -1,0 +1,5 @@
+# Peacekeeper PVP Manager Configuration
+
+# When set to true, the PVP addon is globally disabled and vanilla PVP rules apply.
+# Toggle in-game with /pvptoggle (requires peacekeeper.admin permission).
+pvp_addon_disabled: false

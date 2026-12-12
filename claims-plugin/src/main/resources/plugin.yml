@@ -1,0 +1,51 @@
+name: ClaimsPlugin
+version: ${version}
+main: com.claims.ClaimsPlugin
+api-version: '1.21'
+description: Performance-focused land management with TNT protection, bounding box claiming, and permissions GUI.
+author: areed
+
+depend:
+  - floodgate
+
+commands:
+  claim:
+    description: Claim a bounding box of land (Java) or open claim menu (Bedrock)
+    usage: /claim <x1> <y1> <z1> <x2> <y2> <z2>
+    permission: claims.claim
+  unclaim:
+    description: Unclaim a claim by ID
+    usage: /unclaim <id>
+    permission: claims.unclaim
+  claiminfo:
+    description: View info about the claim you are standing in
+    usage: /claiminfo
+    permission: claims.info
+  claimperm:
+    description: Open the permissions GUI for your claim
+    usage: /claimperm
+    permission: claims.perm
+  claimadmin:
+    description: Admin commands for claims management
+    usage: /claimadmin <reload|remove <id>|list>
+    permission: claims.admin
+
+permissions:
+  claims.claim:
+    description: Allows a player to claim land
+    default: true
+  claims.unclaim:
+    description: Allows a player to unclaim their land
+    default: true
+  claims.info:
+    description: Allows a player to view claim info
+    default: true
+  claims.perm:
+    description: Allows a player to open the permissions GUI
+    default: true
+  claims.admin:
+    description: Admin commands for managing claims
+    default: op
+  claims.bypass:
+    description: Bypass all claim protections
+    default: op

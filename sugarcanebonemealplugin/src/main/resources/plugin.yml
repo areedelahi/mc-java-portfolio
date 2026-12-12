@@ -1,0 +1,7 @@
+name: SugarcaneBonemeal
+version: '${version}'
+main: com.bonemealplusplus.BonemealPlusPlus
+api-version: '1.21'
+description: Allows bonemeal to work on sugarcane and other configurable blocks
+author: areedelahi
+commands: {}

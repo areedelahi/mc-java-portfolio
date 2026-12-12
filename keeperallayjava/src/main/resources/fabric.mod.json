@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "keeperallay",
+  "version": "${version}",
+  "name": "Keeper Allay",
+  "description": "A Fabric port of the Keeper Allay Bedrock Addon",
+  "authors": [
+<<<<<<< Updated upstream
+    "areedelahi"
+=======
+    "Civ"
+>>>>>>> Stashed changes
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/keeperallay/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.civ.keeperallay.KeeperAllayMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+<<<<<<< Updated upstream
+    "minecraft": ">=26.1.2",
+    "java": ">=25",
+=======
+    "minecraft": "1.21.11",
+    "java": ">=21",
+>>>>>>> Stashed changes
+    "fabric-api": "*"
+  }
+}

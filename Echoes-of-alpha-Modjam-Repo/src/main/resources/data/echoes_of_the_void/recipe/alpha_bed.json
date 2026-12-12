@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "PPP"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "P": "echoes_of_the_void:oak_planks"
+  },
+  "result": {
+    "id": "minecraft:white_bed",
+    "count": 1
+  }
+}

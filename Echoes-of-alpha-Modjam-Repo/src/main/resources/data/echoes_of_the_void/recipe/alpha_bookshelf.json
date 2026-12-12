@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "BBB",
+    "PPP"
+  ],
+  "key": {
+    "P": "echoes_of_the_void:oak_planks",
+    "B": "minecraft:book"
+  },
+  "result": {
+    "id": "echoes_of_the_void:bookshelf",
+    "count": 1
+  }
+}

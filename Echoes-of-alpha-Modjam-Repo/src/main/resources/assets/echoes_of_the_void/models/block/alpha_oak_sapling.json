@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "ambientocclusion": false,
+  "textures": {
+    "cross": "echoes_of_the_void:block/alpha_oak_sapling"
+  }
+}
